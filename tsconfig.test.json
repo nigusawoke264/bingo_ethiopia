@@ -1,0 +1,20 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "noEmit": false,
+    "noEmitOnError": true,
+    "outDir": ".test-build",
+    "rootDir": "src",
+    "types": [],
+    "verbatimModuleSyntax": false
+  },
+  "include": [
+    "src/constants/calendar.ts",
+    "src/types/calendar.ts",
+    "src/utils/ethiopianCalendar.ts",
+    "src/services/holidays.ts"
+  ],
+  "exclude": ["node_modules"]
+}

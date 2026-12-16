@@ -1,0 +1,8 @@
+node_modules/
+.expo/
+dist/
+.test-build/
+coverage/
+web-build/
+*.log
+.DS_Store

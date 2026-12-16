@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Ethiopian Calendar",
+    "slug": "ethiopian-calendar",
+    "scheme": "ethiopiancalendar",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ethiopiancalendar.mobile"
+    },
+    "android": {
+      "package": "com.ethiopiancalendar.mobile",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#087443"
+      }
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#087443",
+          "defaultChannel": "events"
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "imageWidth": 220,
+          "resizeMode": "contain",
+          "backgroundColor": "#087443"
+        }
+      ]
+    ]
+  }
+}
